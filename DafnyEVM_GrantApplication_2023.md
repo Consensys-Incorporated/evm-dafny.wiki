@@ -88,6 +88,6 @@ There are four people working on this project:
 
 The amount requested is US$132K, and the breakdown is as follows:
 
-* **(Principle Researcher Costs)** Our budget is for a total of six person months at US$22K per month (`6 x 22 = 132`).  This contributes torwards the costs of the team members at their respective institutions.
+* **(Principle Researcher Costs)** Our budget is for a total of six person months at US$22K per month (`6 x 22K = 132K`).  This contributes torwards the costs of the team members at their respective institutions.
 
 Given the nature of the project, we do not anticipate any other significant costs (e.g. for hardware or software).
