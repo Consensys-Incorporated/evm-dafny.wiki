@@ -52,6 +52,10 @@ method AddBytes(x: u8, y: u8) {
 ```
 This is a simple proof that adding two bytes in the EVM never causes an arithmetic overflow, _no matter what values for `x` and `y` are chosen_.  Note, however, that if `x` and `y` had type `u256` then Dafny would flag the potential arithmetic overflow for us at compile time.  For a longer and more interesting example, see our [short article introducing the DafnyEVM](https://whileydave.com/2023/02/06/formalising-the-ethereum-virtual-machine-in-dafny/).
 
+Formal verifying properties over relatively short bytecode sequences is straightforward with the DafnyEVM.  However, a key challenge lies in scaling up to much larger and more realistic contracts.  In particular, Dafny will timeout when verifying long uninterrupted bytecode sequences.  To that end, we have been experimenting with a proof generation process that breaks the contract's bytecode up into many small chunks (roughly similar to the size of a [basic block](https://en.wikipedia.org/wiki/Basic_block)).  This utilises a simple disassembler for the EVM bytecode, upon which a static analysis is conducted to extract key information (e.g. stack heights, return addresses, the current position of the free memory pointer, etc).  Using this we were able to verify a [simple betting contract written in Solidity](https://github.com/DavePearce/BettingContract) was free from arithmetic overflow and underflow.  You can see the complete proof object [here](https://github.com/ConsenSys/evm-dafny/files/10370458/betting.dfy.txt).  
+
+Whilst we have demonstrated the DafnyEVM can be used to verify more realistic contracts, there remains much to be done before it could be routinely utilised for smart contract verification.  In particular, our demonstration required manual adjustments to the proof object generated from the bytecode which were non-trivial and required considerable expertise.  Furthermore we only consider one security property, namely arithmetic overflow.  There are many other properties that need to be considered before such a tool could be used in a realistic setting.
+
 
 # Project Team
 
