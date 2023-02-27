@@ -29,7 +29,7 @@ In many ways, the purpose of this project is to further explore how Dafny can be
 > _What are you going to research? What is the expected output?_
 
 1. Prototyping EIP.
-1. Scaling up.
+1. Smart Contract Verification.
 
 # Project Team
 
