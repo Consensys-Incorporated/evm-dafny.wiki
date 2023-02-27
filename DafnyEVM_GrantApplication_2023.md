@@ -98,7 +98,30 @@ Cassez, F., Fuller, J., Quiles, H.M.A. (2022). **Deductive Verification of Smart
 
 > _How do you plan to achieve your research objectives?_
 
+## Formal Verification 
 
+The main technique used in software engineering to uncover bugs is testing. However, testing has a severe limitation, as quoted by Dijkstra almost fifty years ago:
+
+_“Program testing can be used to show the presence of bugs, 
+but never to show their absence!”_
+Edsger W. Dijkstra (1930–2002), Turing Award 1972
+
+To provide guarantees that a program does the right thing, we must first precisely define what the program is expected to do. This has the form of a specification, and the program is the implementation. 
+
+It is usually impossible to exhaustively test all the cases, and to prove conformance, and there is a  need for alternative techniques. This is exactly what **program verification** is about. It is based on the seminal work of Tony Hoare, establishing the validity of _Hoare triples_. Hoare triples are of the form { P } f {Q} where 
+f is a function performing a computation (e.g `AddBytes` below), and 
+P is a logical statement corresponding to pre-condition on the input variables of f,  i.e under which condition f is supposed to be used, and
+Q is the post-condition (e.g. (1) and (2) above) on the combination of the input and result variables of f, specifying what is guaranteed to hold at the end of any of f’s computation. 
+
+Proving the validity of Hoare triples is not a trivial task. It involves logical reasoning, finding loop invariants (logical statements) and induction proofs (for loops or recursive calls). However, thanks to tremendous progress in automated reasoning engines (SMT-solvers) in the last two decades, it has become feasible to design verification-aware programming languages, like Dafny that leverage the power of SMT-solvers to automatically verify the validity of Hoare triples. 
+
+## Proposed Method to Verify EIP and Smart Contracts
+
+The DafnyEVM can be used to prove properties about EVM bytecode. It can also be easily configured to support different versions of the semantics of bytecode (e.g. Berlin, London) and gas cost models.
+This makes it a target of choice to prototype EIPs and analyse their effects.
+
+Regarding the second aspects of our project, to verify EVM bytecode, we can instrument the code with _properties_. The methodology to prove functional properties of EVM bytecode is to build _proof objects_: there are Dafny programs that contain the EVM bytecode and some instrumentation (e.g. `assert` statements, `invariants`, `ghost` variables etc). 
+The proof objects enable us to reason about the code and prove some properties of interest.
 
 # Timeline
 
