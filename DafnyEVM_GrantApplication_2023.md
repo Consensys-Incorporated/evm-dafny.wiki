@@ -66,7 +66,7 @@ There are four people working on this project:
 1. **Franck Cassez (ConsenSys, Inc)**.  Franck holds a PhD from École Centrale de Nantes, and was previously an Associate Professor at Macquarie University (see [Google Scholar](https://scholar.google.com/citations?user=raKoMyIAAAAJ&hl=en) and [Homepage](https://franck44.github.io/)).
 2. **David J. Pearce (ConsenSys, Inc)**.  David holds a PhD from Imperial College London, and was previously an Associate Professor at Victoria University of Wellington (see [Google Scholar](https://scholar.google.com/citations?user=x2QxevkAAAAJ&hl=en) and [Homepage](https://whileydave.com)).
 3. **Horacio M. A. Quiles (ConsenSys, Inc)**.
-4. **Joanne Fuller (ConsenSys, Inc).**
+4. **Joanne Fuller (ConsenSys, Inc).** Joanne holds a PhD from Queensland University of Technology (QUT), and was previously a lecturer at QUT  (see [Google Scholar](https://scholar.google.com/citations?user=aCp_g7IAAAAJ&hl=en&oi=ao)).
 
 # Background
 
