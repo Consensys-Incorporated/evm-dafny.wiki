@@ -6,7 +6,7 @@ The [DafnyEVM](https://github.com/ConsenSys/evm-dafny) is an executable formalis
 
 The aim of this project is to further develop the DafnyEVM in two directions: 
 
-1. To demonstrate how the DafnyEVM can be used to prototype future EIPs, such as the upcoming EVM Object Format in [EIP3540](https://eips.ethereum.org/EIPS/eip-3540).  The potential benefits here are that the Dafny Verifier can catch problems that would otherwise be hard to find.
+1. For prototyping and checking future EIPs related to the execution layer (e.g. the upcoming EVM Object Format in [EIP3540](https://eips.ethereum.org/EIPS/eip-3540)).  The potential benefits here are that the Dafny Verifier can catch problems that would otherwise be hard to find.
 2. To demonstrate how the DafnyEVM can be used to verify real-world smart contracts.  In particular, demonstrations up to now have focused on small and artificial contracts (e.g. such as showing the absence of arithmetic overflow/underflow in this [https://github.com/DavePearce/BettingContract](betting contract)).
 
 # Outcomes
