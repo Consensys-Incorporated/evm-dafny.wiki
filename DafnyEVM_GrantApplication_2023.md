@@ -89,7 +89,7 @@ Throughout the project, we expect team members to be following the discussions a
 2. **[EIP3450](https://eips.ethereum.org/EIPS/eip-3540) (EOFv1)**.  The starting point for implementing EOF within the DafnyEVM is to support the high-level container format, type sections, validation rules, etc.  This includes validating against the relevant Ethereum common tests.
 2. **[EIP4200](https://eips.ethereum.org/EIPS/eip-4200) (Static Relative Jumps)**.  This represents a relatively self-contained update to the handling of control flow within the EVM, and should provide a useful test for the DafnyEVM.
 2. **[EIP4750](https://eips.ethereum.org/EIPS/eip-4750) (Functions)**.  This is a more involved update which alters the internal representation of the EVM state by adding a new _return stack_ alongside the _operand stack_.  We anticipate challenges supporting this EIP whilst retaining backwards compatibility with legacy contracts.
-3. **Finalisation**.  At this stage, we aim to wrap up the remaining EIPs ([EIP3670](https://eips.ethereum.org/EIPS/eip-3670) for Code Validation (EOF) and [EIP5450](https://eips.ethereum.org/EIPS/eip-5450) for Stack Validation).
+3. **[EIP3670](https://eips.ethereum.org/EIPS/eip-3670) (Code Validation) and [EIP5450](https://eips.ethereum.org/EIPS/eip-5450) (Stack Validation)**.  At this stage, we aim to wrap up the remaining EIPs.
 
 # Budget
 
