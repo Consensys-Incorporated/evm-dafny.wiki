@@ -101,9 +101,9 @@ Cassez, F., Fuller, J., Quiles, H.M.A. (2022). **Deductive Verification of Smart
 
 The main technique used in software engineering to uncover bugs is testing. However, testing has a severe limitation, as quoted by Dijkstra almost fifty years ago:
 
-_“Program testing can be used to show the presence of bugs, 
-but never to show their absence!”_
-Edsger W. Dijkstra (1930–2002), Turing Award 1972
+> _“Program testing can be used to show the presence of bugs, 
+> but never to show their absence!”_
+> Edsger W. Dijkstra (1930–2002), Turing Award 1972
 
 To provide guarantees that a program does the right thing, we must first precisely define what the program is expected to do. This has the form of a specification, and the program is the implementation. 
 
