@@ -84,13 +84,8 @@ There are four people working on this project:
 
 # Budget
 
-> _Requested grant amount and how this will be used_
+> _Requested grant amount and how this will be used.  Please provide an requested amount and outline of how the grant will be used. A detailed budget proposal would be helpful and some item you could include are: Principle Researchers Costs; Other Staff Costs; Hardware Costs; Software Costs; Data Collection Costs; Indirect Costs_
 
-> _Please provide an requested amount and outline of how the grant will be used. A detailed budget proposal would be helpful and some item you could include are:_
+The amount requested is US$132K, and the breakdown is as follows:
 
-> _* Principle Researchers Costs_
-> _* Other Staff Costs_
-> _* Hardware Costs_
-> _* Software Costs_
-> _* Data Collection Costs_
-> _* Indirect Costs_
+* **(Principle Researcher Costs)** Our budget is for a total of six person months at US$22K per month.  This contributes torwards the costs of the team members at their respective institutions.
