@@ -20,7 +20,7 @@ Success will be measured in two ways: **(1)** by prototyping one or more upcomin
 
 > _How does this project benefit the greater Ethereum ecosystem?_
 
-Dafny is a state-of-the-art programming language which supports (mostly automatic) formal verification.  Dafny is an open source project which is now being [developed primarily at Amazon Web Services](https://www.amazon.science/publications/better-counterexamples-for-dafny).  As such, Dafny represents a new class of powerful tools that could offer significant benefits for the Ethereum ecosystem.  For example, Dafny was previously used by members of our team to [formalise the Eth 2.0 specification](https://github.com/ConsenSys/eth2.0-dafny).
+Dafny is a state-of-the-art programming language which supports (mostly automatic) formal verification.  Dafny is an open source project which is now being [developed primarily at Amazon Web Services](https://www.amazon.science/publications/better-counterexamples-for-dafny).  As such, Dafny represents a new class of powerful tools that could offer significant benefits for the Ethereum ecosystem.  For example, Dafny was previously used by members of our team to [formalise the Eth 2.0 specification](https://github.com/ConsenSys/eth2.0-dafny) and has been used by others to [verify the QBFT consensus protocol](https://github.com/ConsenSys/qbft-formal-spec-and-verification).
 
 # Grant Scope
 
