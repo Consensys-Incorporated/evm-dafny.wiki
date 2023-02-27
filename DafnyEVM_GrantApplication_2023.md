@@ -36,7 +36,7 @@ The initial version of EOF (v1.0) constitutes four additional EIPs:  [EIP3670](h
 
 ## Smart Contract Verification.
 
-The DafnyEVM can be used to verify security properties over arbitrary sequences of bytecodes.  For example, using the DafnyEVM we can formally verify at compile time that the following always holds:
+The DafnyEVM can be used to verify security properties over arbitrary sequences of bytecodes.  For example, using the DafnyEVM we can formally verify at compile time that the following assertion is always true:
 
 ```Dafny
 method AddBytes(x: u8, y: u8) {
@@ -50,7 +50,7 @@ method AddBytes(x: u8, y: u8) {
   assert st.Peek(0) == (x as u256) + (y as u256);
 }
 ```
-
+This is a simple proof that adding two bytes in the EVM never causes an arithmetic overflow, _no matter what values for `x` and `y` are chosen_.  Note, however, that if `x` and `y` had type `u256` then Dafny would flag the potential arithmetic overflow for us at compile time.
 
 
 # Project Team
