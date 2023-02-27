@@ -36,6 +36,23 @@ The initial version of EOF (v1.0) constitutes four additional EIPs:  [EIP3670](h
 
 ## Smart Contract Verification.
 
+The DafnyEVM can be used to verify security properties over arbitrary sequences of bytecodes.  For example, using the DafnyEVM we can formally verify at compile time that the following always holds:
+
+```Dafny
+method AddBytes(x: u8, y: u8) {
+  // Initialise an EVM.
+  var st := InitEmpty(gas:=1000);
+  // Execute three bytecodes
+  st := Push1(x);
+  st := Push1(y);
+  st := Add();
+  // Check top of stack is sum of x and y
+  assert st.Peek(0) == (x as u256) + (y as u256);
+}
+```
+
+
+
 # Project Team
 
 > _How many people are working on this project? Please list their names and roles for the project as well as how many hours per month will each person work on this project?_
