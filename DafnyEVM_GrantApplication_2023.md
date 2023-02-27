@@ -1,10 +1,13 @@
 # Project Abstract
 
-In 3-5 sentences what problem are you trying to solve? (The project abstract may be used for for the winners announcement.)
+The [DafnyEVM](https://github.com/ConsenSys/evm-dafny) is a formalisation of the EVM in [https://dafny.org/](Dafny) being developed by the Trustworthy Smart Contracts team at ConsenSys, inc.  The DafnyEVM is executable and has been validated against a larger number of the [Ethereum Common Tests](https://github.com/ethereum/tests).  The DafnyEVM provides a reference of the EVM semantics which is relatively easy to digest, and which has been checked using the Dafny verifier.  The DafnyEVM can also be used to verify properties of smart contracts written at the bytecode level.  
 
 # Objectives
 
-What are you hoping to accomplish with this grant? How do you define and measure success for this project?
+The aim of this project is to further develop the DafnyEVM in two directions: 
+
+1. To demonstrate how the DafnyEVM can be used to prototype future EIPs, such as the upcoming EVM Object Format in [https://eips.ethereum.org/EIPS/eip-3540](EIP3540).  The potential benefits here are that the Dafny Verifier can catch problems that would otherwise be hard to find.
+2. To demonstrate how the DafnyEVM can be used to verify real-world smart contracts.  In particular, demonstrations up to now have focused on small and artificial contracts (e.g. such as showing the absence of arithmetic overflow/underflow in this [https://github.com/DavePearce/BettingContract](betting contract)).
 
 # Outcomes
 
