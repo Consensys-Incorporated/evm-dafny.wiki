@@ -30,7 +30,7 @@ In many ways, the purpose of this project is to further explore how Dafny can be
 
 ## EVM Object Format
 
-The move towards the EVM Object Format began in the London fork with [EIP3541](https://eips.ethereum.org/EIPS/eip-3541) and will continue in Cancun with [EIP3540](https://eips.ethereum.org/EIPS/eip-3540) EOFv1.
+The move towards the EVM Object Format began in the London fork with [EIP3541](https://eips.ethereum.org/EIPS/eip-3541) and will continue in Cancun with [EIP3540](https://eips.ethereum.org/EIPS/eip-3540) (EOFv1.1).  This process represents a significant and challenging upgrade to the execution layer.  As such, it offers an opportunity for the DafnyEVM to showcase itself as a valuable asset for ensuring such upgrades go smoothly.
 
 [EIP3670](https://eips.ethereum.org/EIPS/eip-3670), Code Validation (EOF)
 [EIP4200](https://eips.ethereum.org/EIPS/eip-4200), Static relative jumps (EOF)
