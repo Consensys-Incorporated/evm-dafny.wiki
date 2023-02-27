@@ -2,8 +2,7 @@
 
 > _In 3-5 sentences what problem are you trying to solve? (The project abstract may be used for for the winners announcement.)_
 
-The Trustworthy Smart Contracts (TSC) Team at [ConsenSys](https://consensys.net/) have developed a formal and executable semantics of the EVM in [Dafny](https://dafny.org/): the
-the [DafnyEVM](https://github.com/ConsenSys/evm-dafny).
+The Trustworthy Smart Contracts (TSC) Team at [ConsenSys](https://consensys.net/) have developed a formal and executable semantics of the EVM in [Dafny](https://dafny.org/): the [DafnyEVM](https://github.com/ConsenSys/evm-dafny).
 The DafnyEVM captures the EVM semantics in a relatively easy-to-digest fashion which, furthermore, is checked using the Dafny verifier.  The DafnyEVM can be used to formally verify properties of smart contracts written at the bytecode level. 
 We have validated our formalisation against a larger number of the [Ethereum Common Tests](https://github.com/ethereum/tests) and demonstrated that the DafnyEVM provides a robust frameweork to reason about bytecode. 
 
