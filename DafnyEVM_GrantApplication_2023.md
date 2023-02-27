@@ -56,7 +56,6 @@ Formal verifying properties over relatively short bytecode sequences is straight
 
 Whilst we have demonstrated the DafnyEVM can be used to verify more realistic contracts, there remains much to be done before it could be routinely utilised for smart contract verification.  In particular, our demonstration required manual adjustments to the proof object generated from the bytecode which were non-trivial and required considerable expertise.  Furthermore we only consider one security property, namely arithmetic overflow.  There are many other properties that need to be considered before such a tool could be used in a realistic setting.
 
-
 # Project Team
 
 > _How many people are working on this project? Please list their names and roles for the project as well as how many hours per month will each person work on this project?_
@@ -81,6 +80,12 @@ There are four people working on this project:
 # Timeline
 
 > _Please include a brief explanation on the milestones/roadmap, along with expected deliverables. Also outline how the funds will be used for the research project and or members of the team._
+
+1. **DafnyEVM Shanghai Upgrade**.  The starting point for the project will be to update the DafnyEVM for the Shanghai fork (once this has occurred).  At this stage, we expect the following EIPs are relevant: [EIP3651](https://eips.ethereum.org/EIPS/eip-3651) (Warm COINBASE); [EIP3855](https://eips.ethereum.org/EIPS/eip-3855) (PUSH0 instruction); [EIP3860](https://eips.ethereum.org/EIPS/eip-3860) Limit and meter initcode.  These are relatively straightforward changes, and we don't anticipate significant difficulties.
+2. **[EIP3450](https://eips.ethereum.org/EIPS/eip-3540) (EOFv1)**.  The starting point for implementing EOF within the DafnyEVM is to support the high-level container format, type sections, validation rules, etc.  This includes validating against the relevant Ethereum common tests.
+2. **[EIP4200](https://eips.ethereum.org/EIPS/eip-4200) (Static Relative Jumps)**.  This EIP is a key 
+
+relevant u
 
 # Budget
 
