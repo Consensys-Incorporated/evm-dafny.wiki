@@ -1,6 +1,6 @@
 # Project Abstract
 
-The [DafnyEVM](https://github.com/ConsenSys/evm-dafny) is an executable formalisation of the EVM in [Dafny](https://dafny.org/) being developed by the Trustworthy Smart Contracts team at [ConsenSys, Inc](https://consensys.net/).  The DafnyEVM has been validated against a larger number of the [Ethereum Common Tests](https://github.com/ethereum/tests).  The DafnyEVM provides a reference of the EVM semantics which is relatively easy to digest, and which has been checked using the Dafny verifier.  The DafnyEVM can also be used to verify properties of smart contracts written at the bytecode level.  
+The [DafnyEVM](https://github.com/ConsenSys/evm-dafny) is an executable formalisation of the EVM in [Dafny](https://dafny.org/) being developed by the Trustworthy Smart Contracts team at [ConsenSys, Inc](https://consensys.net/).  The DafnyEVM captures the EVM semantics in a relatively easy-to-digest fashion which, furthermore, is checked using the Dafny verifier.  The DafnyEVM can be used to verify properties of smart contracts written at the bytecode level, and has been validated against a larger number of the [Ethereum Common Tests](https://github.com/ethereum/tests).  The purpose of this grant application is to support further development of the DafnyEVM and, in particular, to demonstrates its use a number of real-world settings.
 
 # Objectives
 
