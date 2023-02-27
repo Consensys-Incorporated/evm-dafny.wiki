@@ -28,8 +28,16 @@ In many ways, the purpose of this project is to further explore how Dafny can be
 
 > _What are you going to research? What is the expected output?_
 
-1. Prototyping EIP.
-1. Smart Contract Verification.
+## EVM Object Format
+
+The move towards the EVM Object Format began in the London fork with [EIP3541](https://eips.ethereum.org/EIPS/eip-3541) and will continue in Cancun with [EIP3540](https://eips.ethereum.org/EIPS/eip-3540) EOFv1.
+
+[EIP3670](https://eips.ethereum.org/EIPS/eip-3670), Code Validation (EOF)
+[EIP4200](https://eips.ethereum.org/EIPS/eip-4200), Static relative jumps (EOF)
+[EIP4750](https://eips.ethereum.org/EIPS/eip-4750), Functions (EOF)
+[EIP5450](https://eips.ethereum.org/EIPS/eip-5450). Stack Validation (EOF)
+
+## Smart Contract Verification.
 
 # Project Team
 
