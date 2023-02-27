@@ -1,13 +1,17 @@
 # Project Abstract
 
+> _In 3-5 sentences what problem are you trying to solve? (The project abstract may be used for for the winners announcement.)_
+
 The [DafnyEVM](https://github.com/ConsenSys/evm-dafny) is an executable formalisation of the EVM in [Dafny](https://dafny.org/) being developed by the Trustworthy Smart Contracts team at [ConsenSys, Inc](https://consensys.net/).  The DafnyEVM captures the EVM semantics in a relatively easy-to-digest fashion which, furthermore, is checked using the Dafny verifier.  The DafnyEVM can be used to verify properties of smart contracts written at the bytecode level, and has been validated against a larger number of the [Ethereum Common Tests](https://github.com/ethereum/tests).  The purpose of this grant application is to support further development of the DafnyEVM and, in particular, to demonstrates its use a number of real-world settings.
 
 # Objectives
 
+> _What are you hoping to accomplish with this grant? How do you define and measure success for this project?_
+
 The aim of this project is to further develop the DafnyEVM in two directions: 
 
-1. For prototyping and checking future EIPs related to the execution layer (e.g. the upcoming EVM Object Format in [EIP3540](https://eips.ethereum.org/EIPS/eip-3540)).  The potential benefits here are that the Dafny Verifier can catch problems that would otherwise be hard to find.
-2. To demonstrate how the DafnyEVM can be used to verify real-world smart contracts.  In particular, demonstrations up to now have focused on small and artificial contracts (e.g. such as showing the absence of arithmetic overflow/underflow in this [https://github.com/DavePearce/BettingContract](betting contract)).
+1. **For prototyping and checking future EIPs related to the execution layer** (e.g. the upcoming EVM Object Format in [EIP3540](https://eips.ethereum.org/EIPS/eip-3540)).  The benefits of using the DafnyEVM here are that, by leveraging Dafny's verification system, we can catch problems that are otherwise hard to spot, or which cannot be found with existing tools.
+2. **For formally verification of real-world smart contracts**.  Verifying contracts at the bytecode level means we are operating on the actual code that will execute and, thus, compiler bugs (e.g. in Solidity) are not a concern.  Since it provides a complete semantics of the EVM which has been validated against the common tests, the DafnyEVM offers a high-level of confidence.  However, at this time, the DafnyEVM has only been used to verify small and artificial contracts (e.g. such as showing the absence of arithmetic overflow/underflow in this [https://github.com/DavePearce/BettingContract](betting contract)).  Therefore, scaling the DafnyEVM up to real-world contracts remains an open problem.
 
 # Outcomes
 
