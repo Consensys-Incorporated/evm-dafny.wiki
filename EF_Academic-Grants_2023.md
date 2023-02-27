@@ -1,10 +1,12 @@
 # Project Abstract
 
 In 3-5 sentences what problem are you trying to solve? (The project abstract may be used for for the winners announcement.)
-Objectives
+
+# Objectives
 
 What are you hoping to accomplish with this grant? How do you define and measure success for this project?
-Outcomes
+
+# Outcomes
 
 How does this project benefit the greater Ethereum ecosystem?
 
