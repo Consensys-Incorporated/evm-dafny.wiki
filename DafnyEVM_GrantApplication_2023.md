@@ -20,9 +20,14 @@ Success will be measured in two ways: **(1)** by prototyping one or more upcomin
 
 > _How does this project benefit the greater Ethereum ecosystem?_
 
+Dafny is a state-of-the-art programming language which supports (mostly automatic) formal verification.  Having originally been developed at Microsoft, it is an open source project now being [developed primarily at Amazon Web Services](https://www.amazon.science/publications/better-counterexamples-for-dafny) where it is being used in production.
+
 # Grant Scope
 
 > _What are you going to research? What is the expected output?_
+
+1. Prototyping EIP.
+1. Scaling up.
 
 # Project Team
 
