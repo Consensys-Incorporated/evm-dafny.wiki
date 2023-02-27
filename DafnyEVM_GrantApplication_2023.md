@@ -129,11 +129,22 @@ The proof objects enable us to reason about the code and prove some properties o
 
 ## Milestones
 
+There are two tracks of work for this project (EIPs and Smart Contract Verification) which will run in parallel.  They have separate milestones:
+
+### EIP Track
+
 1. **Shanghai Upgrade**.  The starting point for the project will be to update the DafnyEVM for the Shanghai fork (once this has occurred).  At this stage, we expect the following EIPs are relevant: [EIP3651](https://eips.ethereum.org/EIPS/eip-3651) (Warm `COINBASE`); [EIP3855](https://eips.ethereum.org/EIPS/eip-3855) (PUSH0 instruction); [EIP3860](https://eips.ethereum.org/EIPS/eip-3860) (Limit and meter initcode).  These are relatively straightforward changes, and we don't anticipate significant difficulties.
 2. **[EIP3450](https://eips.ethereum.org/EIPS/eip-3540) (EOFv1)**.  The starting point for implementing EOF within the DafnyEVM is to support the high-level container format, type sections, validation rules, etc.  This includes validating against the relevant Ethereum common tests.
 2. **[EIP4200](https://eips.ethereum.org/EIPS/eip-4200) (Static Relative Jumps)**.  This represents a relatively self-contained update to the handling of control flow within the EVM, and should provide a useful test for the DafnyEVM.
 2. **[EIP4750](https://eips.ethereum.org/EIPS/eip-4750) (Functions)**.  This is a more involved update which alters the internal representation of the EVM state by adding a new _return stack_ alongside the _operand stack_.  We anticipate challenges supporting this EIP whilst retaining backwards compatibility with legacy contracts.
 3. **[EIP3670](https://eips.ethereum.org/EIPS/eip-3670) (Code Validation) and [EIP5450](https://eips.ethereum.org/EIPS/eip-5450) (Stack Validation)**.  At this stage, we aim to wrap up the remaining EIPs.
+
+### Smart Contract Verification Track
+
+1. **Verify No Arithmetic Underflow/Overflow in Wrapped Ether**.  The goal here is to repeat the verification conducted on the simple betting contract for a real world contract.  For this milestone, we target the Wrapped Ether contract deployed at `0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2` on mainnet.  In essence, this tests our ability to disassemble the contract and generate the DafnyEVM proof objects.
+2. **Verify Other Simple Properties for Wrapped Ether**.  The goal here is to expand the set of properties that our tool checks for before overflow and underflow.  For example, verifying there is no division by zero with the `DIV` and `IDIV` instructions.  Other example properties might include verifying that `CALLDATALOAD` always requests data within bounds, or similarly that a `RETURNDATACOPY` does not revert due to an out-of-bounds access.
+3. **Verifying Complex Properties for Wrapped Ether**.  The goal here is to further expand the set of properties that our tool checks for.  In particular, to demonstrate that the tool can verify key requirements are met (e.g. preservation of total supply, etc).
+4. **Verifying Other Deployed Contracts**.  At this stage, the goal is to try and use the tool on a wider range of deployed contracts in an effort to: (1) check the tool is capable of scaling to even larger contracts; (2) to look for hidden problems that other tools could not find.
 
 Throughout the project, we expect team members to be following the discussions around the EOF and, for example, attending implementer calls, etc.
 
