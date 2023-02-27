@@ -25,9 +25,18 @@ The aim of this project is to further develop the DafnyEVM in two directions:
 
 > _How many people are working on this project? Please list their names and roles for the project as well as how many hours per month will each person work on this project?_
 
+There are four people working on this project:
+
+1. **Franck Cassez (ConsenSys, Inc)**.  Franck holds a PhD from ???, and was formally a ??? at Macquarie University (see [Google Scholar](https://scholar.google.com/citations?user=raKoMyIAAAAJ&hl=en) and [Homepage](https://franck44.github.io/).
+2. **David J. Pearce (ConsenSys, Inc)**.  David holds a PhD from Imperial College London, and was formally an Associate Professor at Victoria University of Wellington (see [Google Scholar](https://scholar.google.com/citations?user=x2QxevkAAAAJ&hl=en), [Homepage](https://whileydave.com)).
+3. **Horacio M. A. Quiles (ConsenSys, Inc)**.
+4. **Joanne Fuller (ConsenSys, Inc).
+
 # Background
 
 > _Give us a bit of info and include relevant links, if available! Please provide other projects or research papers (ideally public and/or open source), engagements or other types of proof that your team has the necessary experience to undertake the project you are applying for. Any links for us to review? E.g. research papers, blog posts, etc._
+
+* [Blog Post](https://whileydave.com/2023/02/06/formalising-the-ethereum-virtual-machine-in-dafny/).
 
 # Methodology
 
