@@ -155,9 +155,9 @@ For each milestone we will deliver the results in a git repository. Depending on
 
 > _Requested grant amount and how this will be used.  Please provide an requested amount and outline of how the grant will be used. A detailed budget proposal would be helpful and some item you could include are: Principle Researchers Costs; Other Staff Costs; Hardware Costs; Software Costs; Data Collection Costs; Indirect Costs_
 
-The amount requested is US$132K + US$16K = US$148K, and the breakdown is as follows:
+The amount requested is US$132K, and the breakdown is as follows:
 
 * **(Principle Researcher Costs): US$132K** Our budget is for a total of six person months at US$22K per month (`6 x 22K = 132K`).  This contributes towards the costs of team members at their respective institutions.
-* **(Conference Attendance Costs): US$16K**: this part of the budget contributes towards conference costs. We plan to attend 2 conferences x 2 researchers (DevCon or formal verification conferences). 
+<!-- * **(Conference Attendance Costs): US$16K**: this part of the budget contributes towards conference costs. We plan to attend 2 conferences x 2 researchers (DevCon or formal verification conferences).  -->
 
 Given the nature of the project, we do not anticipate any other significant costs (e.g. for hardware or software).
