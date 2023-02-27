@@ -50,7 +50,7 @@ method AddBytes(x: u8, y: u8) {
   assert st.Peek(0) == (x as u256) + (y as u256);
 }
 ```
-This is a simple proof that adding two bytes in the EVM never causes an arithmetic overflow, _no matter what values for `x` and `y` are chosen_.  Note, however, that if `x` and `y` had type `u256` then Dafny would flag the potential arithmetic overflow for us at compile time.
+This is a simple proof that adding two bytes in the EVM never causes an arithmetic overflow, _no matter what values for `x` and `y` are chosen_.  Note, however, that if `x` and `y` had type `u256` then Dafny would flag the potential arithmetic overflow for us at compile time.  For a longer and more interesting example, see our [short article introducing the DafnyEVM](https://whileydave.com/2023/02/06/formalising-the-ethereum-virtual-machine-in-dafny/).
 
 
 # Project Team
