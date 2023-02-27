@@ -15,38 +15,37 @@ The aim of this project is to further develop the DafnyEVM in two directions:
 
 # Outcomes
 
-How does this project benefit the greater Ethereum ecosystem?
+> _How does this project benefit the greater Ethereum ecosystem?_
 
 # Grant Scope
 
-What are you going to research? What is the expected output?
+> _What are you going to research? What is the expected output?_
 
 # Project Team
 
-How many people are working on this project?
+> _How many people are working on this project? Please list their names and roles for the project as well as how many hours per month will each person work on this project?_
 
-Please list their names and roles for the project as well as how many hours per month will each person work on this project?
 # Background
 
-Give us a bit of info and include relevant links, if available! Please provide other projects or research papers (ideally public and/or open source), engagements or other types of proof that your team has the necessary experience to undertake the project you are applying for.
+> _Give us a bit of info and include relevant links, if available! Please provide other projects or research papers (ideally public and/or open source), engagements or other types of proof that your team has the necessary experience to undertake the project you are applying for. Any links for us to review? E.g. research papers, blog posts, etc._
 
-Any links for us to review? E.g. research papers, blog posts, etc.
 # Methodology
 
-How do you plan to achieve your research objectives?
+> _How do you plan to achieve your research objectives?_
 
 # Timeline
 
-Please include a brief explanation on the milestones/roadmap, along with expected deliverables. Also outline how the funds will be used for the research project and or members of the team.
-Budget
+> _Please include a brief explanation on the milestones/roadmap, along with expected deliverables. Also outline how the funds will be used for the research project and or members of the team._
 
-Requested grant amount and how this will be used
+# Budget
 
-Please provide an requested amount and outline of how the grant will be used. A detailed budget proposal would be helpful and some item you could include are:
+> _Requested grant amount and how this will be used_
 
-*     Principle Researchers Costs
-*     Other Staff Costs
-*     Hardware Costs
-*     Software Costs
-*     Data Collection Costs
-*     Indirect Costs
+> _Please provide an requested amount and outline of how the grant will be used. A detailed budget proposal would be helpful and some item you could include are:_
+
+> _* Principle Researchers Costs_
+> _* Other Staff Costs_
+> _* Hardware Costs_
+> _* Software Costs_
+> _* Data Collection Costs_
+> _* Indirect Costs_
