@@ -4,7 +4,7 @@
 
 The Trustworthy Smart Contracts (TSC) Team at [ConsenSys](https://consensys.net/) have developed a formal and executable semantics of the EVM in [Dafny](https://dafny.org/): the [DafnyEVM](https://github.com/ConsenSys/evm-dafny).
 The DafnyEVM captures the EVM semantics in a relatively easy-to-digest fashion which, furthermore, is checked using the Dafny verifier.  The DafnyEVM can be used to formally verify properties of smart contracts written at the bytecode level. 
-We have validated our formalisation against a larger number of the [Ethereum Common Tests](https://github.com/ethereum/tests) and demonstrated that the DafnyEVM provides a robust frameweork to reason about bytecode. 
+We have validated our formalisation against a larger number of the [Ethereum Common Tests](https://github.com/ethereum/tests) and demonstrated that the DafnyEVM provides a robust framework to reason about bytecode. 
 
 **The purpose of this grant application is to support further development of the DafnyEVM and, in particular, to leverage the power of deductive verification for EVM bytecode.**
 
@@ -14,11 +14,11 @@ We have validated our formalisation against a larger number of the [Ethereum Com
 
 The aim of this project is to extend the DafnyEVM in two directions: 
 
-1. **Prototyping and checking future EIPs related to the execution layer** (e.g. the upcoming EVM Object Format in [EIP3540](https://eips.ethereum.org/EIPS/eip-3540)).  The benefits of using the DafnyEVM here are that, by leveraging Dafny's verification system, we can catch subtle errors that may not be uncovered by other techniques like testing. Moreover, we can propose and validate fixes to these problems.. 
+1. **Prototyping and checking future EIPs related to the execution layer** (e.g. the upcoming EVM Object Format in [EIP3540](https://eips.ethereum.org/EIPS/eip-3540)).  The benefits of using the DafnyEVM here are that, by leveraging Dafny's verification system, we can catch subtle errors that may not be uncovered by other techniques like testing. Moreover, we can propose and validate fixes to these problems. 
 
-2. **Formal verification of real-world smart contracts**.  Verifying contracts at the bytecode level means we are operating on the actual code that will execute. In this approach, we do not have to trust the compiler (e.g. from Solidity to EVM).  Since it provides a complete semantics of the EVM which has been validated against the common tests, the DafnyEVM offers a high-level of confidence and broad applicability. However, at this time, the DafnyEVM has only been used to verify short code snippets or small and contracts (e.g. such as showing the absence of arithmetic overflow/underflow in this [betting contract](https://github.com/DavePearce/BettingContract)).  Therefore, scaling the DafnyEVM up to real-world contracts remains an open problem.
+2. **Formal verification of real-world smart contracts**.  Verifying contracts at the bytecode level means we are operating on the actual code that will execute. In this approach, we do not have to trust the compiler (e.g. from Solidity to EVM).  Since it provides a complete semantics of the EVM which has been validated against the Common Tests, the DafnyEVM offers a high-level of confidence and broad applicability. However, at this time, the DafnyEVM has only been used to verify short code snippets or small contracts (e.g. such as showing the absence of arithmetic overflow/underflow in this [betting contract](https://github.com/DavePearce/BettingContract)).  Therefore, scaling the DafnyEVM up to real-world contracts remains an open problem.
 
-Success will be measured in two ways: **(1)** by prototyping one or more upcoming EIPs using the DafnyEVM, were we able to contribute valuable insights to the discussion that, most likely, would otherwise have been missed? **(2)** were we able to verify a useful range of properties for a high-value contract deployed on mainnet?
+Success will be measured in two ways: **(1)** by prototyping one or more upcoming EIPs using the DafnyEVM, were we able to contribute valuable insights to the discussion that, most likely, would otherwise have been missed? **(2)** were we able to verify a useful range of properties for a high-value contract deployed on Mainnet?
 
 # Outcomes
 
@@ -65,7 +65,7 @@ Whilst we have demonstrated the DafnyEVM can be used to verify more realistic co
 
 > _How many people are working on this project? Please list their names and roles for the project as well as how many hours per month will each person work on this project?_
 
-There are four resaerchers working on this project:
+There are four researchers working on this project:
 
 1. **David J. Pearce (ConsenSys)**.  David holds a PhD from Imperial College London, and was previously an Associate Professor at Victoria University of Wellington [[Google Scholar](https://scholar.google.com/citations?user=x2QxevkAAAAJ&hl=en)][[LinkedIn](https://www.linkedin.com/in/david-pearce-8592647/)][[Twitter](https://twitter.com/WhileyDave)][[Homepage](https://whileydave.com)].  _David will act as lead researcher, and expects to work 10hrs per week on the project._
 2. **Franck Cassez (ConsenSys)**.  Franck holds a PhD from École Centrale de Nantes, and was previously an Associate Professor at Macquarie University [[Google Scholar](https://scholar.google.com/citations?user=raKoMyIAAAAJ&hl=en)][[LinkedIn](https://www.linkedin.com/in/franck-cassez-ph-d-b775807/)][[Twitter](https://twitter.com/franckDownunder)][[Homepage](https://franck44.github.io/)].  _Franck will act as a principle researcher, and expects to work 10hrs per week on the project_.
@@ -81,7 +81,7 @@ The TSC team has a long-standing track record in the formal verification of Ethe
 * we have conducted a formal analysis of the [the Eth 2.0 specification](https://github.com/ConsenSys/eth2.0-dafny) and published our results in TACAS'22 (Tools and Algorithms for the Construction and Analysis of Systems), a flagship conference in formal verification:
 Cassez, F., Fuller, J., Asgaonkar, A. (2022). **Formal Verification of the Ethereum 2.0 Beacon Chain.** In: Fisman, D., Rosu, G. (eds) Tools and Algorithms for the Construction and Analysis of Systems. TACAS 2022. Lecture Notes in Computer Science, vol 13243. Springer, Cham. https://doi.org/10.1007/978-3-030-99524-9_9.
 We have presented our results at the Ethereum Engineering Group meeting in this [video](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwibuKGFyrX9AhVU9DgGHQXYAVgQtwJ6BAgKEAI&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DUCSwkUQO_no&usg=AOvVaw1Nzo0QJ7wIuaCpNtv8KLwb).
-Finally, we have written a [first blog post](https://consensys.net/blog/developers/formally-verifying-the-ethereum-2-0-phase-0-specifications/) on our verification work, and [a second post](https://consensys.net/blog/news/formal-verification-of-ethereum-2-0-part-1-fixing-the-array-out-of-bound-runtime-error/) explaning a subtle possible error in the state transition function.
+Finally, we have written a [first blog post](https://consensys.net/blog/developers/formally-verifying-the-ethereum-2-0-phase-0-specifications/) on our verification work, and [a second post](https://consensys.net/blog/news/formal-verification-of-ethereum-2-0-part-1-fixing-the-array-out-of-bound-runtime-error/) explaining a subtle possible error in the state transition function.
 
 * we have formally verified the [Deposit Smart Contracts with Dafny](https://github.com/ConsenSys/deposit-sc-dafny). The results have been published at the flagship conference Formal Methods'21:
 Cassez, F. (2021). **Verification of the Incremental Merkle Tree Algorithm with Dafny.** In: Huisman, M., Păsăreanu, C., Zhan, N. (eds) Formal Methods. FM 2021. Lecture Notes in Computer Science(), vol 13047. Springer, Cham. https://doi.org/10.1007/978-3-030-90870-6_24.
@@ -142,7 +142,7 @@ Throughout the project, we expect team members to be following the discussions a
 
 ### Smart Contract Verification Track
 
-1. **Verify No Arithmetic Underflow/Overflow in Wrapped Ether**.  The goal here is to repeat the verification conducted on the simple betting contract for a real world contract.  For this milestone, we target the Wrapped Ether contract deployed at `0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2` on mainnet.  In essence, this tests our ability to disassemble the contract and generate the DafnyEVM proof objects.
+1. **Verify No Arithmetic Underflow/Overflow in Wrapped Ether**.  The goal here is to repeat the verification conducted on the simple betting contract for a real world contract.  For this milestone, we target the Wrapped Ether contract deployed at `0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2` on Mainnet.  In essence, this tests our ability to disassemble the contract and generate the DafnyEVM proof objects.
 2. **Verify Other Simple Properties for Wrapped Ether**.  The goal here is to expand the set of properties that our tool checks for beyond just overflow and underflow.  For example, verifying there is no division by zero with the `DIV` and `IDIV` instructions.  Other example properties might include verifying that `CALLDATALOAD` always requests data within bounds, or similarly that a `RETURNDATACOPY` does not revert due to an out-of-bounds access.
 3. **Verifying Complex Properties for Wrapped Ether**.  The goal here is to further expand the set of properties that our tool checks for.  In particular, to demonstrate that the tool can verify key requirements are met (e.g. preservation of total supply, etc).
 4. **Verifying Other Deployed Contracts**.  At this stage, the goal is to try and use the tool on a wider range of deployed contracts in an effort to: (1) check the tool is capable of scaling to even larger contracts; (2) to look for hidden problems that other tools could not find.
